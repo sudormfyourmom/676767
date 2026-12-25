@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN" group-title="TVN",TVN
+#EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN" tvg-logo="https://tvlogo.org/poland/tvn-pl.png" group-title="TVN",TVN
 http://91.226.96.110:5555/tvn/index.m3u8
-#EXTINF:-1 tvg-id="TVN7.pl@SD" tvg-name="TVN 7" group-title="TVN",TVN 7
+#EXTINF:-1 tvg-id="TVN7.pl@SD" tvg-name="TVN 7" tvg-logo="https://tvlogo.org/poland/tvn7-pl.png" group-title="TVN",TVN 7
 http://91.226.96.110:5555/tvn7/index.m3u8
-#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-name="TVN24" group-title="TVN",TVN24
+#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-name="TVN24" tvg-logo="https://tvlogo.org/poland/tvn24-pl.png" group-title="TVN",TVN24
 http://91.226.96.110:5555/tvn24/index.m3u8
-#EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-name="TVN Turbo" group-title="TVN",TVN Turbo
+#EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-name="TVN Turbo" tvg-logo="https://tvlogo.org/poland/tvn-turbo-pl.png" group-title="TVN",TVN Turbo
 http://91.226.96.110:5555/tvnturbo/index.m3u8
-#EXTINF:-1 tvg-id="Polsat.pl@SD" tvg-name="Polsat HD" group-title="Polsat",Polsat HD
+#EXTINF:-1 tvg-id="Polsat.pl@SD" tvg-name="Polsat HD" tvg-logo="https://tvlogo.org/poland/polsat-pl.png" group-title="Polsat",Polsat HD
 https://srv7.flussonic111.com/PL_POLSAT_HD/index.m3u8
-#EXTINF:-1 tvg-id="PolsatNews.pl@SD" tvg-name="Polsat News" group-title="Polsat",Polsat News
+#EXTINF:-1 tvg-id="PolsatNews.pl@SD" tvg-name="Polsat News" tvg-logo="https://tvlogo.org/poland/polsat-news-pl.png" group-title="Polsat",Polsat News
 https://cdn-s-lb2.pluscdn.pl/lv/1517830/349/hls/f03a76f3/masterlist.m3u8
